@@ -1,8 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ShoppingCart, Zap } from "lucide-react";
+import { ShoppingCart } from "lucide-react";
 import { WalletButton } from "@/components/web3/wallet-button";
 import { useCartStore } from "@/store/cart-store";
 import { Button } from "@/components/ui/button";
@@ -26,7 +27,7 @@ export function Navbar() {
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 font-bold text-lg">
-          <Zap className="h-5 w-5 text-violet-500" />
+          <Image src="/logo.svg" alt="Web3Shop logo" width={28} height={28} className="h-7 w-7" priority />
           <span className="bg-gradient-to-r from-violet-500 to-cyan-400 bg-clip-text text-transparent">
             Web3Shop
           </span>

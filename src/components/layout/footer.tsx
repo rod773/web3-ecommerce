@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Zap, Code2, X } from "lucide-react";
+import Image from "next/image";
+import { Code2, X } from "lucide-react";
 
 export function Footer() {
   return (
@@ -9,7 +10,7 @@ export function Footer() {
           {/* Brand */}
           <div>
             <Link href="/" className="flex items-center gap-2 font-bold text-lg mb-3">
-              <Zap className="h-5 w-5 text-violet-500" />
+              <Image src="/logo.svg" alt="Web3Shop logo" width={28} height={28} className="h-7 w-7" />
               <span className="bg-gradient-to-r from-violet-500 to-cyan-400 bg-clip-text text-transparent">
                 Web3Shop
               </span>
